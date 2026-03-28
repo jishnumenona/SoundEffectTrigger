@@ -1,0 +1,10 @@
+Prompt for the Sound Effect Trigger tool
+
+I want to create a simple user interface python based tool to trigger sound effects for a live action drama theatrical performance. The user interface should connect to a DJ controller and be able to read the inputs from the DJ controller via USB connection and trigger certain sounds. The sounds that are to be triggered. Should be programmable using the user interface. The version of the DJ controller that I am planning to use is the Pioneer DDJ FLX4. Create a simple user face using Python that can run on Macs. 
+Make sure the software is aesthetic, good looking functional easy to use and scalable and robust and production ready. Use python as the programming language and use poetry for managing or Python dependencies for this project. Make sure that it's easy to scale and deploy and maintain and can be run easily on other machines as well. Make sure to document all the procedures and all the functions and implementation details in a folder called DOCs update the folder with an action plan and execute action plan accordingly and update the progress time in the document. Add a calibration section into the software so that the external hardware like the DJ controller can be sent and debug and troubleshooting in case there is any problems in detecting the buttons think like a professional software developer and design the infrastructure accordingly. Use the link provided below to wash control and manage the storage of the tool. Create a read me file that explains how to install the tool and use the tool. Make sure there are unit test integration, tests, and all the other relevant tests that are needed for this to to be working professionally and to make a production ready. Implemented with utmost professionalism and care and let me know if you have any clarifying questions.
+
+
+
+
+Git : https://github.com/jishnumenona/SoundEffectTrigger.git
+

@@ -1,0 +1,48 @@
+[project]
+name = "sound-effect-trigger"
+version = "1.0.0"
+description = "A professional sound effect trigger tool for live theatrical performances using Pioneer DDJ-FLX4"
+authors = [
+    {name = "Jishnu Menon", email = "jishnumenona@gmail.com"}
+]
+requires-python = ">=3.10,<3.13"
+readme = "README.md"
+license = {text = "MIT"}
+dependencies = [
+    "python-rtmidi>=1.5.0",
+    "customtkinter>=5.2.0",
+    "pygame>=2.5.0",
+    "pillow>=10.0.0",
+    "pydantic>=2.0.0",
+    "pydantic-settings>=2.0.0",
+]
+
+[project.scripts]
+sound-trigger = "sound_effect_trigger.main:main"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^7.4.0"
+pytest-cov = "^4.1.0"
+pytest-mock = "^3.11.0"
+ruff = "^0.1.0"
+mypy = "^1.5.0"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]
+addopts = "-v --cov=sound_effect_trigger --cov-report=term-missing"
+
+[tool.ruff]
+target-version = "py310"
+line-length = 100
+
+[tool.mypy]
+python_version = "3.10"
+warn_return_any = true
+warn_unused_configs = true
